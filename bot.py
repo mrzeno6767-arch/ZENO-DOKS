@@ -41,7 +41,7 @@ async def user(ctx, username: str):
     await ctx.send(f'מתחיל סריקה עבור השם: **{username}**... זה יכול לקחת דקה.')
     try:
         process = await asyncio.create_subprocess_exec(
-            "py", "-m", "maigret", username, "--no-color", "--timeout", "15",
+            "python", "-m", "maigret", username, "--no-color", "--timeout", "15",
             stdout=asyncio.subprocess.PIPE,
             stderr=asyncio.subprocess.PIPE
         )
