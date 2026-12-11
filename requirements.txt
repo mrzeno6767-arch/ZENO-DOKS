@@ -4,3 +4,4 @@ flask
 maigret
 aiohttp
 beautifulsoup4
+truecallerpy
